@@ -136,7 +136,7 @@
 
   // ---------- detail panels ----------
   document.querySelectorAll('[data-open]').forEach((b) =>
-    b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));
+    b.addEventListener('click', () => { b.closest('dialog')?.close(); document.getElementById(b.dataset.open).showModal(); }));
   document.querySelectorAll('.detail').forEach((d) => {
     d.querySelector('[data-close]').addEventListener('click', () => d.close());
     d.addEventListener('click', (e) => { if (e.target === d) d.close(); });  // click outside closes

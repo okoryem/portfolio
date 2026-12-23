@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oryem Kilama · Software engineer</title>
-<meta name="description" content="Oryem Kilama, software engineer. AI, web apps and the tools around them.">
+<title>Oryem Kilama · AI engineer</title>
+<meta name="description" content="Oryem Kilama, AI engineer. I learn how people work, find where AI can help, then build it and keep it running.">
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;450;500&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="styles.css?v=16">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -36,7 +36,8 @@
       <div class="hello">
         <p class="hi">Hi all. I am</p>
         <h1 class="name" translate="no">Oryem Kilama</h1>
-        <p class="role">&gt; Software engineer</p>
+        <p class="role">&gt; AI engineer</p>
+        <p class="pitch">I learn how people work, find where AI can help, then build it and keep it running.</p>
 
         <div class="code">
           <p class="cmt">// find my profile on LinkedIn:</p>
@@ -53,6 +54,7 @@
         <p class="side-head">▾ personal-info</p>
         <ul class="tree" role="list">
           <li><button class="file" type="button" data-file="bio" aria-pressed="true"><span class="folder f-pink" aria-hidden="true"></span>bio</button></li>
+          <li><button class="file" type="button" data-file="how-i-work" aria-pressed="false"><span class="folder f-orange" aria-hidden="true"></span>how-i-work</button></li>
           <li><button class="file" type="button" data-file="interests" aria-pressed="false"><span class="folder f-teal" aria-hidden="true"></span>interests</button></li>
           <li>
             <span class="file file-dir"><span class="folder f-indigo" aria-hidden="true"></span>education</span>
@@ -74,17 +76,31 @@
         <ol class="lines" data-file-body="bio">
           <li>/**</li>
           <li> * About me</li>
-          <li> * I’m Oryem Kilama, a software engineer. I build AI, web apps and the tools around them, and I keep them running after launch.</li>
+          <li> * I’m Oryem Kilama, an AI engineer. I build agents, Claude skills and the apps around them, and I keep them running after launch.</li>
           <li> *</li>
-          <li> * What I enjoy most is building with AI APIs: taking a model and wiring it into real software so it does useful work, like checking invoices or putting together an outfit.</li>
+          <li> * What I enjoy most is finding the slow part of someone’s work and wiring AI into it: checking invoices, writing a weekly newsletter, or finding one shot in hours of footage.</li>
+          <li> *</li>
+          <li> * I also build with AI. Claude Code is part of how I plan, write and test most of what you see here.</li>
           <li> *</li>
           <li> * I studied Computer Science and Global Studies (Migration) at the University of Delaware.</li>
+          <li> */</li>
+        </ol>
+        <ol class="lines" data-file-body="how-i-work" hidden>
+          <li>/**</li>
+          <li> * How I work</li>
+          <li> *</li>
+          <li> * 1. Learn: sit with the people doing the work and see how it really happens.</li>
+          <li> * 2. Find: pick the one step where AI saves the most time, and leave the rest alone.</li>
+          <li> * 3. Build: get a small working version in front of them early.</li>
+          <li> * 4. Test: score it on real examples, not on how good the demo looks.</li>
+          <li> * 5. Keep it running: fix it, improve it, and hand it over clearly.</li>
           <li> */</li>
         </ol>
         <ol class="lines" data-file-body="interests" hidden>
           <li>/**</li>
           <li> * Interests</li>
-          <li> * - Building with AI APIs</li>
+          <li> * - Trying new AI models and tools</li>
+          <li> * - Space, and searching for a lost Moon lander</li>
           <li> * - Traveling</li>
           <li> * - Videography</li>
           <li> * - Soccer</li>
@@ -107,16 +123,16 @@
         <div class="aside" data-aside="bio">
           <p class="cmt aside-title">// skills <span class="hint">(click one to see where I used it)</span></p>
           <div class="skill-group">
+            <p class="cmt">// AI</p>
+            <div class="skills"><button class="skill" type="button" data-skill="AI">AI APIs</button><button class="skill" type="button" data-skill="Claude">Claude</button><button class="skill" type="button" data-skill="Claude skills">Claude skills</button><button class="skill" type="button" data-skill="MCP">MCP servers</button><button class="skill" type="button" data-skill="Evals">Evals</button><span class="skill">TypeSafe Jev</span></div>
+          </div>
+          <div class="skill-group">
             <p class="cmt">// languages</p>
-            <div class="skills"><button class="skill" type="button" data-skill="TypeScript">TypeScript</button><button class="skill" type="button" data-skill="JavaScript">JavaScript</button><button class="skill" type="button" data-skill="Rust">Rust</button><button class="skill" type="button" data-skill="Java">Java</button><span class="skill">SQL</span></div>
+            <div class="skills"><button class="skill" type="button" data-skill="TypeScript">TypeScript</button><button class="skill" type="button" data-skill="JavaScript">JavaScript</button><button class="skill" type="button" data-skill="Python">Python</button><button class="skill" type="button" data-skill="Rust">Rust</button><button class="skill" type="button" data-skill="Java">Java</button><span class="skill">SQL</span></div>
           </div>
           <div class="skill-group">
             <p class="cmt">// frontend</p>
             <div class="skills"><button class="skill" type="button" data-skill="React">React</button><button class="skill" type="button" data-skill="Next.js">Next.js</button><span class="skill">Vite</span><span class="skill">HTML & CSS</span></div>
-          </div>
-          <div class="skill-group">
-            <p class="cmt">// AI</p>
-            <div class="skills"><button class="skill" type="button" data-skill="AI">AI APIs</button><button class="skill" type="button" data-skill="Claude">Claude</button><span class="skill">TypeSafe Jev</span><button class="skill" type="button" data-skill="MCP">MCP</button></div>
           </div>
           <div class="skill-group">
             <p class="cmt">// backend & infra</p>
@@ -124,7 +140,42 @@
           </div>
         </div>
 
+        <div class="aside" data-aside="how-i-work" hidden>
+          <p class="cmt aside-title">// my rule: AI judges, code decides, people approve</p>
+          <div class="rule">
+            <p class="rule-h"><span class="t-ai">AI</span> reads and judges</p>
+            <p>Flight Finder’s AI works out what a typed sentence means. It never touches a date or a price.</p>
+            <button class="btn" type="button" data-open="d-ff">flight-finder</button>
+          </div>
+          <div class="rule">
+            <p class="rule-h"><span class="t-code">Code</span> makes the decision</p>
+            <p>In Invoice Guard, tested rules choose whether to pay, block or ask. A model can’t be talked into sending money.</p>
+            <button class="btn" type="button" data-open="d-ig">invoice-guard</button>
+          </div>
+          <div class="rule">
+            <p class="rule-h"><span class="t-you">People</span> have the final say</p>
+            <p>The newsletter skill writes a full issue, then lists what its author should check before sending it.</p>
+            <button class="btn" type="button" data-open="d-nw">newsletter-writer</button>
+          </div>
+        </div>
+
         <div class="aside" data-aside="interests" hidden>
+          <p class="cmt aside-title">// AI I use for myself</p>
+          <div class="mini">
+            <img src="media/surveyor-4.jpg" width="1400" height="640" loading="lazy" alt="Two views of the same square kilometre of the Moon, with circles where a rules-based detector and a machine-learning detector each raised an alert.">
+            <div class="mini-body">
+              <p><b>Surveyor 4</b> <span class="wip">in progress</span></p>
+              <p>NASA lost contact with this lander in 1967, minutes before touchdown. I’m testing whether machine learning can spot landers in public Moon photos, starting with ones whose location is already known.</p>
+              <p>So far my trained detector ranks 3 of 4 test landers in its top ten, but it raises too many false alarms. Fixing that comes before searching for Surveyor 4 itself.</p>
+            </div>
+          </div>
+          <div class="mini">
+            <div class="mini-body">
+              <p><b>Image Studio</b></p>
+              <p>A Mac app I use to make and edit images with an open AI model that runs entirely on my laptop. Nothing is uploaded, and there’s no subscription. A picture takes about 90 seconds.</p>
+              <ul class="stack"><li>Swift</li><li>Qwen-Image</li><li>stable-diffusion.cpp</li><li>Metal</li></ul>
+            </div>
+          </div>
           <p class="cmt aside-title">// from my travels</p>
           <div class="videos">
             <!-- VIDEO SLOTS: save clips as media/travel-1.mp4 … travel-3.mp4 (and a .jpg still for each) -->
@@ -189,8 +240,33 @@ private static final Gson GSON = new GsonBuilder()
             </div>
           </article>
 
-          <article class="card" data-tech="Rust,Tauri,JavaScript,AI">
-            <p class="card-label"><b>Project 2</b> // _split-seek</p>
+          <article class="card" data-tech="AI,Claude,Claude skills,MCP,Python">
+            <p class="card-label"><b>Project 2</b> // _ai-video-workflow</p>
+            <div class="card-box">
+              <div class="card-img art" role="img" aria-label="Claude connected to four tools: NextNode for notes, SplitSeek for finding footage, beat-cuts for timing and DaVinci Resolve for editing.">
+                <span class="art-hub">Claude</span>
+                <ul class="art-list"><li><b>NextNode</b> ideas and scripts</li><li><b>SplitSeek</b> finds the shot</li><li><b>beat-cuts</b> times the cuts</li><li><b>Resolve</b> marks the timeline</li></ul>
+              </div>
+              <div class="card-body">
+                <p>Claude helping me plan, find and cut travel videos, using tools I built.</p>
+                <button class="btn" type="button" data-open="d-vw">view-project</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tech="AI,Claude,Claude skills,Evals,Python">
+            <p class="card-label"><b>Project 3</b> // _newsletter-writer</p>
+            <div class="card-box">
+              <div class="card-img art art-bars" role="img" aria-label="Style score out of 4: real issues 3.5, my skill 3.5, plain Claude 3.1, generic newsletters 1.0."><p>// style match, out of 4</p><ul><li class=""><span>real issues</span><i style="--v:88%"></i><b>3.5</b></li><li class="me"><span>my skill</span><i style="--v:88%"></i><b>3.5</b></li><li class=""><span>plain Claude</span><i style="--v:78%"></i><b>3.1</b></li><li class=""><span>generic AI</span><i style="--v:25%"></i><b>1.0</b></li></ul></div>
+              <div class="card-body">
+                <p>A Claude skill that writes a weekly newsletter in its author’s voice, with a test to prove it.</p>
+                <button class="btn" type="button" data-open="d-nw">view-project</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tech="Rust,Tauri,JavaScript,AI,MCP">
+            <p class="card-label"><b>Project 4</b> // _split-seek</p>
             <div class="card-box">
               <img class="card-img" src="media/split-seek.jpg" width="1600" height="1110" loading="lazy" alt="SplitSeek searching a folder of 57 clips for &quot;cat&quot;, with six ranked matches and their timestamps.">
               <div class="card-body">
@@ -200,19 +276,8 @@ private static final Gson GSON = new GsonBuilder()
             </div>
           </article>
 
-          <article class="card" data-tech="React,Cloudflare,AI,GitHub Actions">
-            <p class="card-label"><b>Project 3</b> // _fitmeai</p>
-            <div class="card-box">
-              <img class="card-img" src="media/fitmeai.jpg" width="1600" height="1000" loading="lazy" alt="Fit Me Out AI's home page.">
-              <div class="card-body">
-                <p>An AI stylist that builds a full outfit from a store’s live catalogue.</p>
-                <button class="btn" type="button" data-open="d-fit">view-project</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="card" data-tech="React,TypeScript,Cloudflare,MCP">
-            <p class="card-label"><b>Project 4</b> // _nextnode-notes</p>
+          <article class="card" data-tech="React,TypeScript,Cloudflare,MCP,AI">
+            <p class="card-label"><b>Project 5</b> // _nextnode-notes</p>
             <div class="card-box">
               <img class="card-img" src="media/nextnode-desktop.jpg" width="1600" height="972" loading="lazy" alt="NextNode's home page with a canvas of linked notes.">
               <div class="card-body">
@@ -222,8 +287,30 @@ private static final Gson GSON = new GsonBuilder()
             </div>
           </article>
 
+          <article class="card" data-tech="React,Cloudflare,AI,GitHub Actions">
+            <p class="card-label"><b>Project 6</b> // _fitmeai</p>
+            <div class="card-box">
+              <img class="card-img" src="media/fitmeai.jpg" width="1600" height="1000" loading="lazy" alt="Fit Me Out AI's home page.">
+              <div class="card-body">
+                <p>An AI stylist that builds a full outfit from a store’s live catalogue.</p>
+                <button class="btn" type="button" data-open="d-fit">view-project</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tech="AI,Rust,JavaScript">
+            <p class="card-label"><b>Project 7</b> // _flight-finder</p>
+            <div class="card-box">
+              <img class="card-img" src="media/flight-finder.jpg" width="1600" height="1000" loading="lazy" alt="Flight Finder showing sample fares to Miami from four airports, with the cheapest marked on a map.">
+              <div class="card-body">
+                <p>Describe a trip in one sentence and get the cheapest way to make it.</p>
+                <button class="btn" type="button" data-open="d-ff">view-project</button>
+              </div>
+            </div>
+          </article>
+
           <article class="card" data-tech="JavaScript,Java">
-            <p class="card-label"><b>Project 5</b> // _migration-map</p>
+            <p class="card-label"><b>Project 8</b> // _migration-map</p>
             <div class="card-box">
               <img class="card-img" src="media/migration-web.jpg" width="1600" height="1000" loading="lazy" alt="Migration Map showing where refugees from Syria live in 2025, with Turkey, Germany and Lebanon at the top of the list.">
               <div class="card-body">
@@ -234,7 +321,7 @@ private static final Gson GSON = new GsonBuilder()
           </article>
 
           <article class="card" data-tech="Next.js,React,TypeScript,AWS">
-            <p class="card-label"><b>Project 6</b> // _travel-site</p>
+            <p class="card-label"><b>Project 9</b> // _travel-site</p>
             <div class="card-box">
               <img class="card-img" style="object-position: center 75%" src="media/travel-site.jpg" width="1600" height="1000" loading="lazy" alt="The Travels films page: a row of travel clips from Colombia, including Cocora Valley, a football clásico in Medellín, paragliding and Tayrona.">
               <div class="card-body">
@@ -311,7 +398,7 @@ private static final Gson GSON = new GsonBuilder()
   <p class="card-label"><b>Project 1</b> // _invoice-guard</p>
   <h2 id="d-ig-h">Invoice Guard</h2>
   <p class="meta">2026 · PayPal AI Hackathon entry</p>
-  <p>Every invoice gets three checks: PayPal confirms it’s real, the payment history says whether the sender and amount are expected, and a scam-detection model reads the wording. Plain, tested rules then decide to pay, block or ask the owner, and Claude writes a short note explaining any stop. It never pays a first-time sender without asking.</p>
+  <dl class="pbr"><dt>// the problem</dt><dd>Fake invoices are an easy way for a small business to lose money: a renewal nobody bought, or a supplier whose “bank details have changed”. Someone busy pays it.</dd><dt>// what I built</dt><dd>An agent that gives every invoice three checks. PayPal confirms it’s real, the payment history says whether the sender and amount are expected, and a scam-detection model reads the wording. Tested rules then pay it, block it or ask the owner, and Claude explains why it stopped.</dd><dt>// where it stands</dt><dd>It works end to end on PayPal’s test system, where no real money moves. It never pays a first-time sender without asking.</dd></dl>
   <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>PayPal APIs</li><li>TypeSafe Jev</li><li>Claude</li><li>Render</li></ul>
   <div class="links-row">
     <a class="btn btn-link" href="https://www.youtube.com/watch?v=tk77iwL72RI" target="_blank" rel="noopener">watch the demo ↗</a>
@@ -319,13 +406,40 @@ private static final Gson GSON = new GsonBuilder()
   </div>
 </dialog>
 
+<dialog class="detail" id="d-vw" aria-labelledby="d-vw-h">
+  <button class="detail-x" type="button" data-close aria-label="Close">×</button>
+  <p class="card-label"><b>Project 2</b> // _ai-video-workflow</p>
+  <h2 id="d-vw-h">AI video workflow</h2>
+  <p class="meta">2026 · how I make travel videos</p>
+  <dl class="pbr"><dt>// the problem</dt><dd>Editing a short travel video means digging through hours of clips, lining cuts up with the music by hand, and keeping scripts and ideas somewhere you’ll find them again.</dd><dt>// what I built</dt><dd>I connected Claude to every tool in the process. It drafts in my NextNode notes, finds shots with SplitSeek (“the waterfall”), and drops cut points into DaVinci Resolve as markers. I built NextNode, SplitSeek and beat-cuts, a skill that listens to a song’s drums and melody and works out where each cut should land. The Resolve connector is someone else’s; the point is that they all work together.</dd><dt>// where it stands</dt><dd>I use it for my own edits. On one finished video, beat-cuts landed on all 42 of the cuts I had made by hand. I still choose the shots, finish the edit and post it myself.</dd></dl>
+  <ul class="stack"><li>Claude Code</li><li>Claude skills</li><li>MCP</li><li>Python</li><li>Demucs</li><li>librosa</li><li>ffmpeg</li></ul>
+  <div class="links-row"><button class="btn" type="button" data-open="d-ss">see SplitSeek</button><button class="btn" type="button" data-open="d-nn">see NextNode</button></div>
+</dialog>
+
+<dialog class="detail" id="d-nw" aria-labelledby="d-nw-h">
+  <button class="detail-x" type="button" data-close aria-label="Close">×</button>
+  <p class="card-label"><b>Project 3</b> // _newsletter-writer</p>
+  <h2 id="d-nw-h">Newsletter writer</h2>
+  <p class="meta">2026 · built for a company’s hiring process</p>
+  <dl class="pbr"><dt>// the problem</dt><dd>A weekly newsletter only works if it sounds like the person who signs it. Plain AI drafts are quick, but they sound like AI.</dd><dt>// what I built</dt><dd>A Claude skill based on 12 published issues. One prompt researches the past week’s news, links every source and writes a complete issue. It never makes up the author’s experiences or clients, and it ends with a list of what to check. I also built a test that hides the names and scores each draft against real issues.</dd><dt>// where it stands</dt><dd>In a small blind test, the skill’s drafts scored 3.5 out of 4 for style, level with real issues. Plain Claude scored about 3.1 and generic AI newsletters about 1. I checked every news story against its source.</dd></dl>
+  <ul class="stack"><li>Claude skills</li><li>Prompt design</li><li>Evals</li><li>TypeSafe Jev</li><li>Python</li></ul>
+</dialog>
+
+<dialog class="detail" id="d-ff" aria-labelledby="d-ff-h">
+  <button class="detail-x" type="button" data-close aria-label="Close">×</button>
+  <p class="card-label"><b>Project 7</b> // _flight-finder</p>
+  <h2 id="d-ff-h">Flight Finder</h2>
+  <p class="meta">2026 · runs on my own computer</p>
+  <dl class="pbr"><dt>// the problem</dt><dd>Finding the cheapest way to be somewhere by a certain day means checking several airports, dates and one-way combinations by hand.</dd><dt>// what I built</dt><dd>You type “be in Miami by January 20th, leaving from Philadelphia, Baltimore or DC”. AI works out what each part means, and code handles all the dates and prices. It compares airports, days, and round trips against two one-ways, then keeps watching the price and tells me when it drops.</dd><dt>// where it stands</dt><dd>It runs on my Mac with live Google Flights fares, and has a limit on searches so it stays cheap to use. The picture shows sample data.</dd></dl>
+  <ul class="stack"><li>Rust</li><li>JavaScript</li><li>TypeSafe Jev</li><li>SerpApi</li><li>D3</li></ul>
+</dialog>
+
 <dialog class="detail" id="d-ss" aria-labelledby="d-ss-h">
   <button class="detail-x" type="button" data-close aria-label="Close">×</button>
-  <p class="card-label"><b>Project 2</b> // _split-seek</p>
+  <p class="card-label"><b>Project 4</b> // _split-seek</p>
   <h2 id="d-ss-h">SplitSeek</h2>
   <p class="meta">2026 · Devpost “Build With AI: Basics” hackathon</p>
-  <p>LOG footage is flat and grey, so dozens of clips from one trip look almost identical as thumbnails. SplitSeek is a small macOS app you keep open next to your video editor: point it at a folder, type something like “a waterfall” or “llamas”, and it ranks the matching moments with timestamps, confidence and a preview that starts at the right second.</p>
-  <p>A Rust engine pulls a frame every 2 seconds with ffmpeg, decoding only keyframes on the Mac’s video hardware (about 30× faster on 4K HEVC), caches them, and asks TypeSafe’s Jev image model one yes/no question per frame. Back-to-back matches are joined into stretches and ranked. Original clips are only ever read, never changed.</p>
+  <dl class="pbr"><dt>// the problem</dt><dd>LOG footage is flat and grey, so dozens of clips from one trip look almost the same as thumbnails.</dd><dt>// what I built</dt><dd>A Mac app that searches footage in plain words. Type “a waterfall” and it ranks the matching moments, with a preview that starts at the right second. A Rust engine samples a frame every 2 seconds, and an AI model answers one yes/no question about each. It also runs as an MCP server, so Claude can search the footage for you.</dd><dt>// where it stands</dt><dd>I use it on my own travel clips. Reading only keyframes made preparing 4K video about 30 times faster. Original clips are never changed.</dd></dl>
   <ul class="stack"><li>Rust</li><li>Tauri 2</li><li>JavaScript</li><li>ffmpeg</li><li>VideoToolbox</li><li>TypeSafe Jev</li></ul>
   <div class="links-row">
     <a class="btn btn-link" href="https://www.youtube.com/watch?v=_8SlFUXS8xs" target="_blank" rel="noopener">watch the demo ↗</a>
@@ -335,27 +449,27 @@ private static final Gson GSON = new GsonBuilder()
 
 <dialog class="detail" id="d-fit" aria-labelledby="d-fit-h">
   <button class="detail-x" type="button" data-close aria-label="Close">×</button>
-  <p class="card-label"><b>Project 3</b> // _fitmeai</p>
+  <p class="card-label"><b>Project 6</b> // _fitmeai</p>
   <h2 id="d-fit-h">FitMeAI</h2>
   <p class="meta">2025–2026</p>
-  <p>One click picks a top, bottoms, outerwear and accessories that go together, each linked to its product page. Visitors can steer it by occasion, colours and budget, and TypeSafe’s Jev model decides what works together. A daily job refreshes thousands of products into Cloudflare KV, split so each request reads only what it needs. Built on boohooMAN’s public men’s catalogue as a test store; not affiliated with boohooMAN.</p>
+  <dl class="pbr"><dt>// the problem</dt><dd>Online clothing stores have thousands of items. Putting a whole outfit together takes work, so shoppers buy one piece or nothing.</dd><dt>// what I built</dt><dd>One click picks a top, bottoms, outerwear and accessories that go together, each linked to its product page. Shoppers can steer it by occasion, colours and budget, and an AI model decides what matches. The catalogue refreshes itself every day.</dd><dt>// where it stands</dt><dd>Live, and anyone can try it. It uses boohooMAN’s public men’s catalogue as a test store and isn’t affiliated with boohooMAN.</dd></dl>
   <ul class="stack"><li>React</li><li>Vite</li><li>Cloudflare Workers</li><li>Workers KV</li><li>TypeSafe Jev</li><li>GitHub Actions</li></ul>
   <a class="btn btn-link" href="https://fitmeoutai.com" target="_blank" rel="noopener">open fitmeoutai.com ↗</a>
 </dialog>
 
 <dialog class="detail" id="d-nn" aria-labelledby="d-nn-h">
   <button class="detail-x" type="button" data-close aria-label="Close">×</button>
-  <p class="card-label"><b>Project 4</b> // _nextnode-notes</p>
+  <p class="card-label"><b>Project 5</b> // _nextnode-notes</p>
   <h2 id="d-nn-h">NextNode Notes</h2>
   <p class="meta">2026 · my own product</p>
-  <p>Notes, files and sketches sit on infinite canvases, saved as Markdown and JSON Canvas files in storage you already have: your computer, Google Drive, Dropbox, GitHub or OneDrive. It has an AI assistant that works with any model provider, and an MCP server so AI apps can work inside your notes. I run, fix and ship updates to it myself.</p>
+  <dl class="pbr"><dt>// the problem</dt><dd>Most notes apps keep your work inside their service, where other tools can’t reach it.</dd><dt>// what I built</dt><dd>A visual notes app that saves everything as plain files in storage you already have: your computer, Google Drive, Dropbox, GitHub or OneDrive. The built-in assistant works with any model provider, and an MCP server lets AI apps read and write your notes.</dd><dt>// where it stands</dt><dd>Live at nextnodenotes.com. I run it, fix it and ship the updates myself.</dd></dl>
   <ul class="stack"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>React Flow</li><li>CodeMirror 6</li><li>three.js</li><li>Cloudflare Workers</li><li>MCP</li></ul>
   <a class="btn btn-link" href="https://nextnodenotes.com" target="_blank" rel="noopener">open nextnodenotes.com ↗</a>
 </dialog>
 
 <dialog class="detail" id="d-mm" aria-labelledby="d-mm-h">
   <button class="detail-x" type="button" data-close aria-label="Close">×</button>
-  <p class="card-label"><b>Project 5</b> // _migration-map</p>
+  <p class="card-label"><b>Project 8</b> // _migration-map</p>
   <h2 id="d-mm-h">Migration Map</h2>
   <p class="meta">2024 – 2026</p>
   <p>An interactive world map built on live data from the UN refugee agency (UNHCR). Click a country to see where its people have fled, with figures for refugees, asylum seekers and people displaced inside the country; click a second country to see a single route, such as how many Syrian refugees live in Germany. Every view has its own link, so a map can be shared exactly as you see it.</p>
@@ -369,7 +483,7 @@ private static final Gson GSON = new GsonBuilder()
 
 <dialog class="detail" id="d-ts" aria-labelledby="d-ts-h">
   <button class="detail-x" type="button" data-close aria-label="Close">×</button>
-  <p class="card-label"><b>Project 6</b> // _travel-site</p>
+  <p class="card-label"><b>Project 9</b> // _travel-site</p>
   <h2 id="d-ts-h">Travels</h2>
   <p class="meta">2026 · work in progress</p>
   <p>A home for the footage I shoot on my trips, filmed in 4K and colour-graded in DaVinci Resolve. Clips are organised by country on an interactive world map and in a films gallery: 17 so far, from Peru, Ecuador, Colombia, Guatemala and Grenada.</p>
@@ -381,6 +495,6 @@ private static final Gson GSON = new GsonBuilder()
   </div>
 </dialog>
 
-<script src="script.js?v=15" defer></script>
+<script src="script.js?v=16" defer></script>
 </body>
 </html>

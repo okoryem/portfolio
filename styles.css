@@ -287,6 +287,36 @@ button.skill:hover, button.skill:focus-visible { border-color: var(--orange); co
   .pane-form { border-right: 0; border-bottom: 1px solid var(--line); }
 }
 
+/* ---------- AI positioning: pitch, rules, write-ups, drawn card art ---------- */
+.pitch { margin: 18px 0 0; max-width: 46ch; color: var(--white); font-size: 17px; line-height: 1.6; }
+.f-orange { background: var(--orange); }
+.rule { padding: 0 0 22px; margin: 0 0 22px; border-bottom: 1px solid var(--line); }
+.rule:last-child { border-bottom: 0; margin: 0; }
+.rule p { margin: 0 0 12px; line-height: 1.6; color: var(--white); }
+.rule .rule-h { font-size: 17px; }
+.t-ai { color: var(--teal); }
+.t-code { color: #8a96ff; }
+.t-you { color: var(--orange); }
+.mini-body .stack { margin: 0; }
+.wip { margin-left: 8px; font-size: 13px; color: var(--orange); }
+.pbr { margin: 0; }
+.pbr dt { margin: 18px 0 4px; }
+.pbr dd { margin: 0; line-height: 1.7; color: var(--white); }
+
+.art { background: #111; padding: 0 clamp(16px, 7%, 32px); display: flex; align-items: center; gap: 22px; font-size: clamp(11px, 3.6cqw, 14px); }
+.card-box { container-type: inline-size; }
+.art-hub { flex: none; padding: 10px 14px; border: 1px solid var(--orange); border-radius: 8px; color: var(--orange); }
+.art-list { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 1px solid #444; line-height: 2; white-space: nowrap; }
+.art-list b { color: var(--teal); font-weight: 500; }
+.art-bars { display: block; }
+.art-bars p { margin: 0; padding: 5% 0 2%; }
+.art-bars ul { list-style: none; margin: 0; padding: 0; line-height: 1.9; }
+.art-bars li { display: grid; grid-template-columns: 13ch 1fr 4ch; gap: 10px; align-items: center; }
+.art-bars i { height: 8px; border-radius: 4px; background: linear-gradient(90deg, #7a7a7a var(--v), #262626 var(--v)); }
+.art-bars b { font-weight: 400; color: var(--white); text-align: right; }
+.art-bars .me span { color: var(--teal); }
+.art-bars .me i { background: linear-gradient(90deg, var(--teal) var(--v), #262626 var(--v)); }
+
 /* ---------- phone ---------- */
 @media (max-width: 760px) {
   body { padding: 0; }
